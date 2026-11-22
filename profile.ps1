@@ -62,14 +62,4 @@ Set-PSReadLineKeyHandler -Chord Ctrl+r -ScriptBlock {
 
 Set-PSReadLineKeyHandler -Chord 'Ctrl+Spacebar' -Function Complete
 
-# Define the function to fetch and queue the last command
-function Run-LastCommand {
-    $lastCmd = (Get-History -Count 1).CommandLine
-    if ($lastCmd) {
-        [Microsoft.PowerShell.PSConsoleReadLine]::Insert($lastCmd)
-        [Microsoft.PowerShell.PSConsoleReadLine]::AcceptLine()
-    }
-}
-Set-PSReadLineKeyHandler -Key 'k' -ScriptBlock { Run-LastCommand }
-
 # Note: To set global env variables, use the setup_env_variables script

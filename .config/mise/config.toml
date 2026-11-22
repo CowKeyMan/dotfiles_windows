@@ -19,9 +19,12 @@ ninja = "latest"
 node = "latest"
 ripgrep = "latest"
 rust = "latest"
+cmake = "4.5.0-rc1"
+clice = "0.1.2026110808"
 
 [tool_alias]
 slang = "github:shader-slang/slang"
+clice = "github:clice-io/clice"
 
 [settings]
 minimum_release_age = "7d"

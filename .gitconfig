@@ -4,6 +4,7 @@ tool = vimdiff
 [core]
 editor = nvim
 autocrlf = true
+	eol = lf
 
 [pull]
 rebase = true

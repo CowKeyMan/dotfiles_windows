@@ -3,7 +3,9 @@ version: '3'
 tasks:
   install-winget-common:
     summary:
-    cmd: winget configure -f winget.common.yaml
+    cmds:
+      - winget configure --enable
+      - winget configure -f winget.common.yaml
 
   install-mise-packages:
     summary: install packages configured through mise
@@ -12,3 +14,7 @@ tasks:
   setup-env-variables:
     summary: Set the PATH env variable
     cmd: uv run scripts/setup_env_variables.py
+
+  install-nerdfonts:
+    summary: fonts
+    cmd: "echo 'Get from here: https://github.com/wslr/my-nerd-fonts/tree/master'"

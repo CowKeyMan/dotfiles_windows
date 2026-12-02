@@ -3,14 +3,15 @@ Set-PSReadLineOption -Colors @{
   Operator = "White"
 }
 
-# Open the shortcut for developer settings, go to the VC folder, find the 64 version, right click, press 'properties' and on the first page copy the command and past it below
-# . "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvars64.bat"
-
-# 1. Import the VS Developer Shell module
+$VCFolderCommunity = 'C:\Program Files\Microsoft Visual Studio\18\Community'
+$VCFolderProfessional = 'C:\Program Files\Microsoft Visual Studio\18\Professional'
+if (Test-Path -Path $VCFolderCommunity) {
 Import-Module "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\Microsoft.VisualStudio.DevShell.dll"
-
-# 2. Initialize the environment for x64 development
 Enter-VsDevShell -VsInstallPath "C:\Program Files\Microsoft Visual Studio\18\Community" -SkipAutomaticLocation -Arch amd64
+} elseif (Test-Path -Path $VCFolderProfessional) {
+Import-Module "C:\Program Files\Microsoft Visual Studio\18\Professional\Common7\Tools\Microsoft.VisualStudio.DevShell.dll"
+Enter-VsDevShell -VsInstallPath "C:\Program Files\Microsoft Visual Studio\18\Professional" -SkipAutomaticLocation -Arch amd64
+}
 
 Set-PSReadlineOption -EditMode Vi
 
@@ -36,7 +37,7 @@ if ($PWD.Path -eq "$env:SystemRoot\System32") {
 
 Set-Variable -Name MaximumHistoryCount -Value 30000
 
-Set-PSReadLineOption –HistoryNoDuplicates:$true
+Set-PSReadLineOption –HistoryNoDuplicates:$True
 Set-PSReadLineOption -ViModeIndicator:Cursor
 
 # Fzf
@@ -60,6 +61,26 @@ Set-PSReadLineKeyHandler -Chord Ctrl+r -ScriptBlock {
     }
 }
 
+function Invoke-LastCommand {
+  $lastCmd = Get-History |
+    Where-Object { $_.CommandLine -ne 'k' -and $_.CommandLine -notlike 'Invoke-LastCommand*' } |
+    Select-Object -Last 1 |
+    Select-Object - ExpandProperty CommandLine
+  if ($lastCmd) {
+    Write-Host "Running: $lastCmd" -ForegroundColor Cyan
+    Invoke-Expression $lastCmd
+    $historyPath = (Get-PSReadLineOption).HistorySavePath
+    Add-Content -Path $hidtoryPath -Value $lastCmd
+  }
+}
+Set-Alias -Name k -Value Invoke-LastCommand
+
 Set-PSReadLineKeyHandler -Chord 'Ctrl+Spacebar' -Function Complete
+
+if (Test-Path -Path $HOME/profile_extras.ps1) {
+  . $HOME/profile_extras.ps1
+}
+
+$env:UV_EXCLUDE_NEWER = (Get-Date).ToUniversalTime().AddMonths(-1).ToString('yyyy-MM-ddTHH:mm:ssZ')
 
 # Note: To set global env variables, use the setup_env_variables script

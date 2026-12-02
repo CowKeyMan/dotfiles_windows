@@ -24,3 +24,5 @@ prune = true
 [credential]
 helper = store
 
+[merge]
+tool = nvim

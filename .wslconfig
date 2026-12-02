@@ -1,6 +1,6 @@
 [wsl2]
 memory=12GB
 localhostforwarding=true
-# networkingMode=mirrored
+# networkingMode=nat
 firewall=true
 guiApplications=true

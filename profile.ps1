@@ -65,12 +65,12 @@ function Invoke-LastCommand {
   $lastCmd = Get-History |
     Where-Object { $_.CommandLine -ne 'k' -and $_.CommandLine -notlike 'Invoke-LastCommand*' } |
     Select-Object -Last 1 |
-    Select-Object - ExpandProperty CommandLine
+    Select-Object -ExpandProperty CommandLine
   if ($lastCmd) {
     Write-Host "Running: $lastCmd" -ForegroundColor Cyan
     Invoke-Expression $lastCmd
     $historyPath = (Get-PSReadLineOption).HistorySavePath
-    Add-Content -Path $hidtoryPath -Value $lastCmd
+    Add-Content -Path $historyPath -Value $lastCmd
   }
 }
 Set-Alias -Name k -Value Invoke-LastCommand

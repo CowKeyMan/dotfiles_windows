@@ -21,12 +21,14 @@ ripgrep = "latest"
 rust = "latest"
 cmake = "latest"
 clice = "latest"
-"github:wolfpld/tracy" = "latest"
+tracy = "latest"
 opencode = "latest"
+stylua = "latest"
 
 [tool_alias]
 slang = "github:shader-slang/slang"
 clice = "github:clice-io/clice"
+tracy = "github:wolfpld/tracy"
 
 [settings]
 minimum_release_age = "7d"

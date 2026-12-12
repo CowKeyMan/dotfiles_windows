@@ -190,6 +190,45 @@ checksum = "sha256:c0766af54195dfa0bcd9a0cb63a45c313fbaffdebb9f736f666e9ba4be8c9
 url = "https://github.com/cli/cli/releases/download/v2.94.0/gh_2.94.0_windows_amd64.zip"
 provenance = "github-attestations"
 
+[[tools."github:wolfpld/tracy"]]
+version = "0.15.0"
+backend = "github:wolfpld/tracy"
+
+[tools."github:wolfpld/tracy"."platforms.linux-arm64"]
+checksum = "sha256:62e6208655d857659cc79e1bea24a190241b10fa88a7f7f88ae2d434725bce39"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/linux-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861647"
+
+[tools."github:wolfpld/tracy"."platforms.linux-arm64-musl"]
+checksum = "sha256:62e6208655d857659cc79e1bea24a190241b10fa88a7f7f88ae2d434725bce39"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/linux-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861647"
+
+[tools."github:wolfpld/tracy"."platforms.linux-x64"]
+checksum = "sha256:62e6208655d857659cc79e1bea24a190241b10fa88a7f7f88ae2d434725bce39"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/linux-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861647"
+
+[tools."github:wolfpld/tracy"."platforms.linux-x64-musl"]
+checksum = "sha256:62e6208655d857659cc79e1bea24a190241b10fa88a7f7f88ae2d434725bce39"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/linux-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861647"
+
+[tools."github:wolfpld/tracy"."platforms.macos-arm64"]
+checksum = "sha256:8f4b83ca358016d40a0295658c76596e3056e9e2dd9c8afd4a7874e526987b40"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/macos-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861645"
+
+[tools."github:wolfpld/tracy"."platforms.macos-x64"]
+checksum = "sha256:8f4b83ca358016d40a0295658c76596e3056e9e2dd9c8afd4a7874e526987b40"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/macos-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861645"
+
+[tools."github:wolfpld/tracy"."platforms.windows-x64"]
+checksum = "sha256:3549555e0ce253932b9e37dc2c2b72af9fe46f65c64391cbf1762a4a510f67c7"
+url = "https://github.com/wolfpld/tracy/releases/download/v0.15.0/windows-0.15.0.zip"
+url_api = "https://api.github.com/repos/wolfpld/tracy/releases/assets/714861643"
+
 [[tools.godot]]
 version = "4.6.3-stable"
 backend = "aqua:godotengine/godot"
@@ -258,29 +297,29 @@ checksum = "sha256:81b35819085dd73a204c3219464c5f154cb111a526ec63dad793c0eefd469
 url = "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-jdk_x64_windows_hotspot_26.0.1_8.zip"
 
 [[tools.neovim]]
-version = "0.12.3"
+version = "0.12.6"
 backend = "vfox:mise-plugins/vfox-neovim"
 
 [tools.neovim."platforms.linux-arm64"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-linux-arm64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
 
 [tools.neovim."platforms.linux-arm64-musl"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-linux-arm64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
 
 [tools.neovim."platforms.linux-x64"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-linux-x86_64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
 
 [tools.neovim."platforms.linux-x64-musl"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-linux-x86_64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
 
 [tools.neovim."platforms.macos-arm64"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-macos-arm64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz"
 
 [tools.neovim."platforms.macos-x64"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-macos-x86_64.tar.gz"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-x86_64.tar.gz"
 
 [tools.neovim."platforms.windows-x64"]
-url = "https://github.com/neovim/neovim/releases/download/v0.12.3/nvim-win64.zip"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip"
 
 [[tools.ninja]]
 version = "1.13.2"
@@ -345,6 +384,10 @@ url = "https://nodejs.org/dist/v26.8.2/node-v26.8.2-darwin-x64.tar.gz"
 [tools.node."platforms.windows-x64"]
 checksum = "sha256:cf02f5d0c06c794b84f277177d5cf3743d0924ca49f6641cd435dd7cb6ee9085"
 url = "https://nodejs.org/dist/v26.8.2/node-v26.8.2-win-x64.zip"
+
+[[tools.opencode]]
+version = "1.17.4"
+backend = "aqua:anomalyco/opencode"
 
 [[tools.python]]
 version = "3.14.6"
@@ -523,6 +566,38 @@ checksum = "sha256:a41896cba523ecfecaf67d18bdb7767349112a45540ac0b88e8ce48e10ce2
 url = "https://github.com/shader-slang/slang/releases/download/v2026.17.1/slang-2026.17.1-windows-x86_64.zip"
 url_api = "https://api.github.com/repos/shader-slang/slang/releases/assets/556886983"
 
+[[tools.stylua]]
+version = "2.6.0"
+backend = "aqua:JohnnyMorganz/StyLua"
+
+[tools.stylua."platforms.linux-arm64"]
+checksum = "sha256:8e67539e5fdf7a81cd03cf592b0df18d3bb96ee17a5ea5d9bf67b86387b903b0"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-aarch64.zip"
+
+[tools.stylua."platforms.linux-arm64-musl"]
+checksum = "sha256:278495597e3827417f3af7b9ad38011ad4a5ec725503553160ab69b7301059bb"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-aarch64-musl.zip"
+
+[tools.stylua."platforms.linux-x64"]
+checksum = "sha256:48ee7db28346f96f4bd545e190ab080a88a7b5a664e97649cf5d5c60426f402d"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-x86_64-musl.zip"
+
+[tools.stylua."platforms.linux-x64-musl"]
+checksum = "sha256:48ee7db28346f96f4bd545e190ab080a88a7b5a664e97649cf5d5c60426f402d"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-x86_64-musl.zip"
+
+[tools.stylua."platforms.macos-arm64"]
+checksum = "sha256:dab9b66d340ca5ffc8225211f1dcf89b84783e09b8cbec8c518497eba81f3c42"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-macos-aarch64.zip"
+
+[tools.stylua."platforms.macos-x64"]
+checksum = "sha256:90779aa873837b2dff8eb3361bd27950303914c24265a59cae0a0d0629d71585"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-macos-x86_64.zip"
+
+[tools.stylua."platforms.windows-x64"]
+checksum = "sha256:fd13b4014e3b779c244bbc03f2c282e357f15bc526de6a6fa5ecbc447538313c"
+url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-windows-x86_64.zip"
+
 [[tools.task]]
 version = "3.53.1"
 backend = "aqua:go-task/task"
@@ -554,6 +629,10 @@ url = "https://github.com/go-task/task/releases/download/v3.53.1/task_darwin_amd
 [tools.task."platforms.windows-x64"]
 checksum = "sha256:27c0cd248c12cba03d8958d954a3df981c900be885ec9ce5f6a3cdc4e9a19316"
 url = "https://github.com/go-task/task/releases/download/v3.53.1/task_windows_amd64.zip"
+
+[[tools.tracy]]
+version = "0.15.0"
+backend = "github:wolfpld/tracy"
 
 [[tools.ty]]
 version = "0.0.80"
